@@ -15,6 +15,7 @@ body {
 
 /* Header Banner Styling */
 .site-header {
+  width: 100%;
   background-color: #004d40; /* Dark teal accent color (adjust color hex code to match your branding) */
   padding: 15px 20px;
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
@@ -24,6 +25,8 @@ body {
   max-width: 1000px;
   margin: 0 auto;
   display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
   align-items: center;
   justify-content: space-between;
 }
